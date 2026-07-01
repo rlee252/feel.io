@@ -1,0 +1,15 @@
+<h1>Feel.io</h1>
+
+<h3>Hints</h3>
+
+<ul>
+    {% for hint in hints %}
+        <li>{{ hint }}</li>
+    {% endfor %}
+</ul>
+<p><b>Attempts left:</b> {{ attempts }}</p>
+
+<form method="POST" action="/guess">
+    <input name="guess" placeholder="Enter emotion">
+    <button type="submit">Guess</button>
+</form>

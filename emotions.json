@@ -1,0 +1,31 @@
+[
+  {
+    "emotion": "anxiety",
+    "definition": "A feeling of worry or unease about something uncertain.",
+    "related words": [
+      "racing thoughts",
+      "restlessness",
+      "rapid heartbeat"
+    ]
+  },
+  {
+    "emotion": "joy",
+    "definition": "A strong feeling of happiness and pleasure.",
+    "related words": [
+      "smiling",
+      "laughter",
+      "energy"
+    ]
+  },
+  {
+    "emotion": "anxiety",
+    "definition": "Anxiety is an emotion characterized by an unpleasant state of inner turmoil and includes feelings of dread over anticipated events. Anxiety is different from fear in that fear is defined as the emotional response to a present threat, whereas anxiety is the anticipation of a future one. It is often accompanied by nervous behavior such as pacing back and forth, somatic complaints, and rumination.",
+    "related_words": [
+      "anxiousness",
+      "worried",
+      "fear",
+      "horror",
+      "restlessness"
+    ]
+  }
+]
